@@ -1,0 +1,58 @@
+<resources>
+
+    <string name="app_name">Hyrule Compendium</string>
+
+    <!-- Login -->
+    <string name="login_title">Hyrule Compendium</string>
+    <string name="login_welcome">Welcome, adventurer!</string>
+    <string name="login_subtitle">Discover the secrets of Hyrule.</string>
+    <string name="email_hint">Email address</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Enter Compendium</string>
+
+    <!-- Login validation -->
+    <string name="error_email_required">Enter your email address.</string>
+    <string name="error_email_invalid">Enter a valid email address.</string>
+    <string name="error_password_required">Enter your password.</string>
+    <string name="error_invalid_credentials">Invalid email or password.</string>
+
+    <!-- Home -->
+    <string name="home_title">Hyrule Compendium</string>
+    <string name="home_subtitle">Choose a category to explore.</string>
+
+    <!-- Categories -->
+    <string name="category_creatures">Creatures</string>
+    <string name="category_equipment">Equipment</string>
+    <string name="category_materials">Materials</string>
+    <string name="category_monsters">Monsters</string>
+    <string name="category_treasure">Treasure</string>
+
+    <!-- Entries -->
+    <string name="entries_title">Compendium entries</string>
+    <string name="entry_image">Compendium entry image</string>
+    <string name="entries_empty">No entries found.</string>
+    <string name="entry_selected">Selected: %1$s</string>
+
+    <!-- Entry details -->
+    <string name="detail_title">Entry details</string>
+    <string name="detail_id">No. %1$d</string>
+    <string name="detail_category">Category</string>
+    <string name="detail_description">Description</string>
+    <string name="detail_locations">Common Locations</string>
+    <string name="detail_no_locations">No known locations.</string>
+    <string name="detail_no_description">No description available.</string>
+    <string name="detail_location_item">• %1$s</string>
+
+    <!-- Network errors -->
+    <string name="error_connection">Unable to connect. Check your Internet connection and try again.</string>
+    <string name="error_loading_entries">Unable to load entries. Please try again.</string>
+    <string name="error_loading_detail">Unable to load entry details. Please try again.</string>
+    <string name="retry_button">Try again</string>
+
+    <!-- General -->
+    <string name="back_button">Back</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>
+

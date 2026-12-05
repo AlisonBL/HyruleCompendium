@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/home_title"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="24dp"
+            android:text="@string/home_subtitle"
+            android:gravity="center" />
+
+        <Button
+            android:id="@+id/btnCreatures"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/category_creatures"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btnEquipment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/category_equipment"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btnMaterials"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/category_materials"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btnMonsters"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/category_monsters"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/btnTreasure"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/category_treasure"
+            android:textAllCaps="false" />
+
+    </LinearLayout>
+
+</ScrollView>
