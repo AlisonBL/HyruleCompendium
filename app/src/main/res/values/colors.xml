@@ -2,4 +2,21 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="hyrule_night_top">#13264D</color>
+    <color name="hyrule_night_bottom">#345A9D</color>
+    <color name="hyrule_gold">#D8B15C</color>
+    <color name="hyrule_gold_dark">#B99345</color>
+    <color name="parchment_bg">#F5EFE5</color>
+    <color name="parchment_panel">#F1E2C9</color>
+    <color name="parchment_input">#FCF7EE</color>
+    <color name="ink_brown">#4E4034</color>
+    <color name="soft_brown">#7B6958</color>
+    <color name="panel_stroke">#B89C69</color>
+    <color name="button_purple">#6E55B7</color>
+    <color name="button_purple_dark">#59449A</color>
+    <color name="title_light">#FFF7E7</color>
+    <color name="royal_blue">#34536F</color>
+    <color name="royal_blue_dark">#223B56</color>
+    <color name="frame_dark">#745533</color>
+    <color name="ripple_gold">#55E4BE67</color>
 </resources>

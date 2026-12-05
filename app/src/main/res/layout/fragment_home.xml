@@ -1,72 +1,14 @@
-<?xml version="1.0" encoding="utf-8"?>
-<ScrollView
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:fillViewport="true">
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:gravity="center"
-        android:padding="24dp">
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/home_title"
-            android:textSize="28sp"
-            android:textStyle="bold"
-            android:gravity="center" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:layout_marginBottom="24dp"
-            android:text="@string/home_subtitle"
-            android:gravity="center" />
-
-        <Button
-            android:id="@+id/btnCreatures"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/category_creatures"
-            android:textAllCaps="false" />
-
-        <Button
-            android:id="@+id/btnEquipment"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/category_equipment"
-            android:textAllCaps="false" />
-
-        <Button
-            android:id="@+id/btnMaterials"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/category_materials"
-            android:textAllCaps="false" />
-
-        <Button
-            android:id="@+id/btnMonsters"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/category_monsters"
-            android:textAllCaps="false" />
-
-        <Button
-            android:id="@+id/btnTreasure"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/category_treasure"
-            android:textAllCaps="false" />
-
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/parchment_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal" android:padding="24dp">
+        <ImageView android:layout_width="52dp" android:layout_height="46dp" android:layout_marginTop="12dp" android:src="@drawable/ic_triforce" android:importantForAccessibility="no"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center" android:fontFamily="serif" android:text="@string/home_title" android:textColor="@color/ink_brown" android:textSize="28sp" android:textStyle="bold"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="20dp" android:gravity="center" android:text="@string/home_subtitle" android:textColor="@color/soft_brown" android:textSize="15sp"/>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnCreatures" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="64dp" android:background="@drawable/bg_category_button" android:backgroundTint="@null" android:foreground="@drawable/custom_ripple" android:drawableStart="@drawable/ic_creatures" android:drawablePadding="16dp" android:gravity="center_vertical|start" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="10dp" android:paddingBottom="10dp" android:fontFamily="serif" android:text="@string/category_creatures" android:textAllCaps="false" android:textColor="@color/title_light" android:textSize="20sp" android:textStyle="bold" app:backgroundTint="@null" android:drawableEnd="@drawable/ic_pixel_next"/>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnEquipment" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="64dp" android:background="@drawable/bg_category_button" android:backgroundTint="@null" android:foreground="@drawable/custom_ripple" android:drawableStart="@drawable/ic_equipment" android:drawablePadding="16dp" android:gravity="center_vertical|start" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="10dp" android:paddingBottom="10dp" android:fontFamily="serif" android:text="@string/category_equipment" android:textAllCaps="false" android:textColor="@color/title_light" android:textSize="20sp" android:textStyle="bold" app:backgroundTint="@null" android:drawableEnd="@drawable/ic_pixel_next"/>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnMaterials" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="64dp" android:background="@drawable/bg_category_button" android:backgroundTint="@null" android:foreground="@drawable/custom_ripple" android:drawableStart="@drawable/ic_materials" android:drawablePadding="16dp" android:gravity="center_vertical|start" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="10dp" android:paddingBottom="10dp" android:fontFamily="serif" android:text="@string/category_materials" android:textAllCaps="false" android:textColor="@color/title_light" android:textSize="20sp" android:textStyle="bold" app:backgroundTint="@null" android:drawableEnd="@drawable/ic_pixel_next"/>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnMonsters" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="64dp" android:background="@drawable/bg_category_button" android:backgroundTint="@null" android:foreground="@drawable/custom_ripple" android:drawableStart="@drawable/ic_monsters" android:drawablePadding="16dp" android:gravity="center_vertical|start" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="10dp" android:paddingBottom="10dp" android:fontFamily="serif" android:text="@string/category_monsters" android:textAllCaps="false" android:textColor="@color/title_light" android:textSize="20sp" android:textStyle="bold" app:backgroundTint="@null" android:drawableEnd="@drawable/ic_pixel_next"/>
+        <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnTreasure" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="64dp" android:background="@drawable/bg_category_button" android:backgroundTint="@null" android:foreground="@drawable/custom_ripple" android:drawableStart="@drawable/ic_treasure" android:drawablePadding="16dp" android:gravity="center_vertical|start" android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="10dp" android:paddingBottom="10dp" android:fontFamily="serif" android:text="@string/category_treasure" android:textAllCaps="false" android:textColor="@color/title_light" android:textSize="20sp" android:textStyle="bold" app:backgroundTint="@null" android:drawableEnd="@drawable/ic_pixel_next"/>
+        <ImageView android:layout_width="120dp" android:layout_height="20dp" android:layout_gravity="center_horizontal" android:layout_marginTop="28dp" android:src="@drawable/ornament_pixel" android:contentDescription="@null" android:importantForAccessibility="no"/>
     </LinearLayout>
-
 </ScrollView>
