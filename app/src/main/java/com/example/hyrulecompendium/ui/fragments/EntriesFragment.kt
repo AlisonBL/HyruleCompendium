@@ -58,9 +58,16 @@ class EntriesFragment : Fragment() {
 
         binding.apply {
 
-            tvCategory.text = category.replaceFirstChar {
-                it.uppercase()
-            }
+            tvCategory.text = getString(
+                when (category) {
+                    Constants.CREATURES -> R.string.category_creatures
+                    Constants.EQUIPMENT -> R.string.category_equipment
+                    Constants.MATERIALS -> R.string.category_materials
+                    Constants.MONSTERS -> R.string.category_monsters
+                    Constants.TREASURE -> R.string.category_treasure
+                    else -> R.string.entries_title
+                }
+            )
 
             rvEntries.layoutManager = GridLayoutManager(
                 requireContext(),
