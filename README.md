@@ -68,4 +68,4 @@ La navegación se realiza mediante **Fragments**, utilizando FragmentManager, Bu
 
 - **Nombre:** Alison Becerra Lara
 - **Correo:** alisonblara@gmail.com
-- **GitHub:** [https://github.com/AlisonBL](https://github.com/AlisonBL/HyruleCompendium)
+- **GitHub:** [Hyrule Compendium](https://github.com/AlisonBL/HyruleCompendium)
